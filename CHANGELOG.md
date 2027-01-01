@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2
+- README: clearer title, introduction and image descriptions. No functional changes.
+
 ## 1.1.1
 - Own icon for the integration (shown under Settings → Devices & services, needs Home Assistant 2026.3 or newer).
 - Change the VRM access token without removing the integration: Settings → Devices & services → VRM goes HA → ⋮ → *Reconfigure*.
