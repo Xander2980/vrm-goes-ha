@@ -1,8 +1,9 @@
-# VRM goes HA
+# VRM goes HA – Victron VRM dashboard for Home Assistant
 
 [🇩🇪 Deutsche Anleitung](README.de.md)
 
-The look of the **Victron VRM portal** in Home Assistant – one integration with two parts:
+The look of the **Victron VRM portal** in Home Assistant: **energy flow cards** and **solar and consumption forecast** for
+**Cerbo GX / Venus OS** systems with PV and battery – one HACS integration with two parts:
 
 - **VRM style cards**: energy flow overview, consumption / solar / battery chart with forecasts, and a comparison of
   your own forecast with the VRM forecast. Every device is configurable: as many grid phases, PV inverters, solar
@@ -21,15 +22,15 @@ The integration loads the cards on every dashboard automatically – no resource
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
 
-![Overview](cards/docs/overview.png)
+![Victron energy flow card in Home Assistant: grid, solar, battery and AC loads](cards/docs/overview.png)
 
-![Chart with forecasts](cards/docs/chart.png)
+![Home Assistant energy chart with consumption, solar, battery SoC and forecast](cards/docs/chart.png)
 
-![Solar forecast comparison](cards/docs/compare.png)
+![Solar forecast compared with the Victron VRM forecast in Home Assistant](cards/docs/compare.png)
 
 <p>
-  <img src="cards/docs/mobile-overview.png" alt="Phone layout: overview" width="300">
-  <img src="cards/docs/mobile-chart.png" alt="Phone layout: chart" width="300">
+  <img src="cards/docs/mobile-overview.png" alt="Victron VRM dashboard on a phone: energy flow overview" width="300">
+  <img src="cards/docs/mobile-chart.png" alt="Victron VRM dashboard on a phone: solar and consumption chart" width="300">
 </p>
 
 ## Features
