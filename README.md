@@ -15,6 +15,12 @@ The integration loads the cards on every dashboard automatically – no resource
 > Unofficial project, not affiliated with or endorsed by Victron Energy. "Victron", "Victron Energy" and "VRM" are
 > trademarks or names of Victron Energy B.V. and are only used to describe compatibility.
 
+### 💚 Support me: a coffee for the energy flow ☕⚡
+
+**Your roof collects the sun, your developer collects coffee.** If the animated lines make you smile, top up my battery. 💚
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
+
 ![Overview](cards/docs/overview.png)
 
 ![Chart with forecasts](cards/docs/chart.png)
@@ -241,6 +247,12 @@ is used. Values in Wh are converted automatically.
 - `cards/src/` – the cards (plain JavaScript, no dependencies). `cards/build.sh` joins the files into
   `custom_components/vrm_forecast/frontend/vrm-style-cards.js`, which the integration serves.
   Texts are written in German in the code and translated in `cards/src/10-i18n.js` – add a language there.
+
+## Support
+
+If this integration helps you: [support me on Ko-fi](https://ko-fi.com/xander29).
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
 
 ## License
 

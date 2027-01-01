@@ -16,6 +16,12 @@ Die Integration lädt die Karten automatisch auf jedem Dashboard – keine Resso
 > „Victron Energy“ und „VRM“ sind Marken bzw. Namen der Victron Energy B.V. und werden hier nur verwendet, um die
 > Kompatibilität zu beschreiben.
 
+### 💚 Support mich: ein Kaffee für den Energiefluss ☕⚡
+
+**Dein Dach sammelt Sonne, dein Entwickler sammelt Kaffee.** Wenn dir die animierten Linien gefallen, lade meinen Akku auf. 💚
+
+[![Unterstütze mich auf Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze_mich-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
+
 ![Übersicht](cards/docs/overview.png)
 
 ![Diagramm mit Prognosen](cards/docs/chart.png)
@@ -192,6 +198,12 @@ Prognose (`…_fc_adj`), wird sie genommen. Werte in Wh werden automatisch umger
 - `custom_components/vrm_forecast/` – die Integration (Python). Tests: `python -m pytest` (braucht `pytest-homeassistant-custom-component`).
 - `cards/src/` – die Karten (reines JavaScript, keine Abhängigkeiten). `cards/build.sh` fügt die Dateien zu
   `custom_components/vrm_forecast/frontend/vrm-style-cards.js` zusammen, das die Integration ausliefert.
+
+## Unterstützen
+
+Wenn dir die Integration hilft: [Unterstütze mich auf Ko-fi](https://ko-fi.com/xander29).
+
+[![Unterstütze mich auf Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze_mich-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/xander29)
 
 ## Lizenz
 
