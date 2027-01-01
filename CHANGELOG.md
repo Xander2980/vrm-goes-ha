@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3
+- Security: the forecast name (`forecast.name`) is now escaped in the comparison card, so `<` or `&` no longer break the card and markup is not executed.
+
 ## 1.1.2
 - README: clearer title, introduction and image descriptions. No functional changes.
 

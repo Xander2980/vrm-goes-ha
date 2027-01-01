@@ -952,16 +952,16 @@ class VrmBaseCompareCard extends VrmChartCard {
 <div class="wrap"><div class="stage">
   ${this._navHtml()}
   <div class="chartbox"><div class="head">${L_(M.title)}</div>
-    <div class="sub">${L_(M.sub, { fc: this._c.fcName })}</div>
+    <div class="sub">${L_(M.sub, { fc: vrmEsc(this._c.fcName) })}</div>
     <svg id="svg" width="${G.svgW}" height="${G.svgH}"></svg>
-    <div class="legend">${this._legendHtml([[L_("Eigene Berechnung"), M.c], [this._c.fcName, "#3c87d6"], [L_(M.ist), "var(--t3);height:3px"]])}</div>
+    <div class="legend">${this._legendHtml([[L_("Eigene Berechnung"), M.c], [vrmEsc(this._c.fcName), "#3c87d6"], [L_(M.ist), "var(--t3);height:3px"]])}</div>
     <div class="msg" id="msg">${L_("Lade Daten …")}</div>
     <div class="note" id="note"></div>
   </div>
   ${tile(ts[4], L_(M.actT), "c_act", "c_act_n")}
   ${tile(ts[0], L_("Eigene Prognose (Tag)"), "c_own", "c_own_n")}
-  ${tile(ts[1], L_("{fc} (Tag)", { fc: this._c.fcName }), "c_vrm", "c_vrm_n")}
-  ${tile(ts[2], L_("Abweichung eigen − {fc}", { fc: this._c.fcName }), "c_diff", "c_diff_n")}
+  ${tile(ts[1], L_("{fc} (Tag)", { fc: vrmEsc(this._c.fcName) }), "c_vrm", "c_vrm_n")}
+  ${tile(ts[2], L_("Abweichung eigen − {fc}", { fc: vrmEsc(this._c.fcName) }), "c_diff", "c_diff_n")}
   ${tile(ts[3], L_("Mittl. Fehler je Stunde"), "c_mae", "c_mae_n", true)}
 </div></div>`;
     this._root = root;
@@ -999,7 +999,7 @@ class VrmBaseCompareCard extends VrmChartCard {
       const vo = gv(hh, "own"), vv = vrmOk(hh) ? gv(hh, "vrm") : null, va = gv(hh, "act");
       const cl = hh.cloud != null && M.own === "solOwn" ? ` (${L_("Bewölkung")} ${Math.round(hh.cloud)} %)` : "";
       if (vo != null && vo > 0.002) out.push(`<rect x="${cx - bw - 0.5}" y="${y(vo)}" width="${bw}" height="${B - y(vo)}" fill="${M.c}"><title>${hl} – ${L_("eigene Prognose")}: ${vo.toFixed(2)} kWh${cl}</title></rect>`);
-      if (vv != null && vv > 0.002) out.push(`<rect x="${cx + 0.5}" y="${y(vv)}" width="${bw}" height="${B - y(vv)}" fill="#3c87d6"><title>${hl} – ${this._c.fcName}: ${vv.toFixed(2)} kWh</title></rect>`);
+      if (vv != null && vv > 0.002) out.push(`<rect x="${cx + 0.5}" y="${y(vv)}" width="${bw}" height="${B - y(vv)}" fill="#3c87d6"><title>${hl} – ${vrmEsc(this._c.fcName)}: ${vv.toFixed(2)} kWh</title></rect>`);
       if (i < curIdx && va != null) pts.push([cx, y(va), va, hl]);
     });
     this._axisLabels(out, G, hours, slot, "hour");
